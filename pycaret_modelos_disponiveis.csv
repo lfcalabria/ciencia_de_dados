@@ -1,0 +1,20 @@
+﻿Name,Reference,Turbo
+Logistic Regression,sklearn.linear_model._logistic.LogisticRegression,True
+K Neighbors Classifier,sklearn.neighbors._classification.KNeighborsClassifier,True
+Naive Bayes,sklearn.naive_bayes.GaussianNB,True
+Decision Tree Classifier,sklearn.tree._classes.DecisionTreeClassifier,True
+SVM - Linear Kernel,sklearn.linear_model._stochastic_gradient.SGDClassifier,True
+SVM - Radial Kernel,sklearn.svm._classes.SVC,False
+Gaussian Process Classifier,sklearn.gaussian_process._gpc.GaussianProcessClassifier,False
+MLP Classifier,sklearn.neural_network._multilayer_perceptron.MLPClassifier,False
+Ridge Classifier,sklearn.linear_model._ridge.RidgeClassifier,True
+Random Forest Classifier,sklearn.ensemble._forest.RandomForestClassifier,True
+Quadratic Discriminant Analysis,sklearn.discriminant_analysis.QuadraticDiscriminantAnalysis,True
+Ada Boost Classifier,sklearn.ensemble._weight_boosting.AdaBoostClassifier,True
+Gradient Boosting Classifier,sklearn.ensemble._gb.GradientBoostingClassifier,True
+Linear Discriminant Analysis,sklearn.discriminant_analysis.LinearDiscriminantAnalysis,True
+Extra Trees Classifier,sklearn.ensemble._forest.ExtraTreesClassifier,True
+Extreme Gradient Boosting,xgboost.sklearn.XGBClassifier,True
+Light Gradient Boosting Machine,lightgbm.sklearn.LGBMClassifier,True
+CatBoost Classifier,catboost.core.CatBoostClassifier,True
+Dummy Classifier,sklearn.dummy.DummyClassifier,True

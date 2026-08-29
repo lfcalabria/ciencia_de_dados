@@ -1,0 +1,856 @@
+2026-08-29 10:16:15,465:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-29 10:16:15,465:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-29 10:16:15,465:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-29 10:16:15,465:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-29 10:16:59,275:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:16:59,279:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:17:01,429:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:17:01,431:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:17:01,518:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:17:01,524:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:17:01,631:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:17:01,641:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:17:01,727:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:17:01,729:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:17:01,801:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:17:01,804:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:17:03,689:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:17:03,693:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:17:03,772:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:17:03,774:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:24:59,508:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-29 10:24:59,508:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-29 10:24:59,508:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-29 10:24:59,508:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-29 10:27:21,881:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:27:21,885:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:27:22,034:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:27:22,038:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:27:22,140:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:27:22,144:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:27:22,217:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:27:22,219:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:27:22,288:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:27:22,291:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:27:22,384:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:27:22,387:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:27:22,675:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:27:22,680:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:27:22,792:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:27:22,797:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:00,089:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:34:00,093:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:00,171:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:34:00,174:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:00,282:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:34:00,285:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:00,400:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:34:00,405:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:00,623:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:34:00,632:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:00,752:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:34:00,754:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:01,110:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:34:01,112:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:01,201:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:34:01,211:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:01,389:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:34:01,394:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:01,503:INFO:Soft dependency imported: xgboost: 3.2.0
+2026-08-29 10:34:01,507:INFO:Soft dependency imported: catboost: 1.2.10
+2026-08-29 10:34:09,897:WARNING:D:\mestrado\.venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-08-29 10:34:09,897:WARNING:D:\mestrado\.venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-08-29 10:34:09,897:WARNING:D:\mestrado\.venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-08-29 10:34:09,897:WARNING:D:\mestrado\.venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-08-29 10:34:09,897:WARNING:D:\mestrado\.venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-08-29 10:34:09,897:WARNING:D:\mestrado\.venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-08-29 10:34:11,038:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,038:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,038:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,038:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,038:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,038:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,038:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:11,038:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:11,934:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,934:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,935:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,935:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,936:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:11,937:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,938:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,939:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,948:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:11,948:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:15,149:WARNING:D:\mestrado\.venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-08-29 10:34:15,213:WARNING:D:\mestrado\.venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-08-29 10:34:15,473:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,476:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,888:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,892:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,892:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,897:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,897:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:15,901:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,901:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,903:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,906:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,912:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,914:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:15,914:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:16,535:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,538:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,538:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,542:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,544:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,545:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:16,545:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,548:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,548:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,549:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,555:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,555:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:16,969:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,969:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,970:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,975:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,975:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:16,977:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,978:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,981:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,989:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:16,989:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:17,599:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:17,600:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:17,605:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:17,605:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:17,606:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:17,607:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:17,608:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:17,616:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:17,616:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:17,616:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:17,620:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,796:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,801:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,804:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,804:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,806:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,807:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:22,809:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,811:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,812:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,814:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,817:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:22,817:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:25,188:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet.
+  warnings.warn(
+
+2026-08-29 10:34:25,188:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet.
+  warnings.warn(
+
+2026-08-29 10:34:25,188:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet.
+  warnings.warn(
+
+2026-08-29 10:34:25,188:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet.
+  warnings.warn(
+
+2026-08-29 10:34:25,188:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet.
+  warnings.warn(
+
+2026-08-29 10:34:25,188:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet.
+  warnings.warn(
+
+2026-08-29 10:34:25,188:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet.
+  warnings.warn(
+
+2026-08-29 10:34:25,188:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet.
+  warnings.warn(
+
+2026-08-29 10:34:25,235:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (500) reached and the optimization hasn't converged yet.
+  warnings.warn(
+
+2026-08-29 10:34:25,549:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:25,554:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:25,560:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:25,562:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:25,562:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+ keepdims=keepdims, where=where)
+
+2026-08-29 10:34:25,566:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:25,566:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:25,572:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:25,572:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:25,573:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:25,573:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:26,118:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:26,119:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:26,121:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:26,124:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:26,124:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:26,125:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:26,129:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:26,129:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:26,129:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:26,134:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:26,135:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:27,053:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,054:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,056:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,057:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,065:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,065:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,069:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,069:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,071:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:27,078:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,084:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,084:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:27,589:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,593:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,593:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,599:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,604:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,607:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,607:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:27,608:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,608:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,608:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,611:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:27,611:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:27,690:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-08-29 10:34:27,690:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-08-29 10:34:27,690:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-08-29 10:34:27,690:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-08-29 10:34:27,690:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-08-29 10:34:27,690:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-08-29 10:34:27,690:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-08-29 10:34:27,712:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-08-29 10:34:28,303:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,305:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,305:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,308:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,308:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,310:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,310:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,311:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,312:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:28,312:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,313:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,313:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:28,975:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,976:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,976:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,977:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,984:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,985:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,986:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:28,987:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,988:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,988:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:28,989:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:28,989:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,390:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,391:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,392:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,398:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,401:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,401:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:29,405:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,405:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,415:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,416:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,417:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:29,418:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:30,323:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:30,327:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:30,332:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:30,334:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:30,335:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:30,337:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:30,338:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:30,338:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:30,340:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:30,341:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:30,349:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:30,349:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:36,374:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:36,375:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:36,376:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:36,379:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:36,382:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:36,382:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:36,384:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:36,386:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:36,386:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:34:36,386:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:34:36,387:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:02,459:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:02,462:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:02,462:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:02,466:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:02,466:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:02,466:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:35:02,468:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:02,493:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:02,493:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:35:02,501:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:02,502:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:02,502:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:23,263:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:23,270:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:23,270:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:23,272:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:23,362:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:23,363:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:35:23,367:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:23,369:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:23,369:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:35:23,381:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:24,454:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:24,454:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:39,082:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:39,085:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:39,085:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:35:39,093:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:39,093:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:35:39,095:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:39,095:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:39,097:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:39,098:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:39,100:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:53,544:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:53,549:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:57,773:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:57,775:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:35:57,775:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:57,777:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:57,781:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:57,784:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:57,788:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:57,789:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:57,789:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:57,793:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+
+2026-08-29 10:35:57,793:WARNING:D:\mestrado\.venv\Lib\site-packages\numpy\core\_methods.py:187: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(x, axis, dtype, out, keepdims=keepdims, where=where)
+
+2026-08-29 10:35:58,141:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-08-29 10:35:58,141:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-08-29 10:35:58,141:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-08-29 10:35:58,141:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-08-29 10:35:58,141:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-08-29 10:35:58,141:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-08-29 10:35:58,141:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-08-29 10:35:58,141:WARNING:D:\mestrado\.venv\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
